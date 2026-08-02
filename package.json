@@ -1,0 +1,18 @@
+{
+  "name": "solid-principles-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SOLID principles agent skills — code development and review framework for predictable, maintainable architecture",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mayelili/solid-principles-skills"
+  },
+  "license": "MIT",
+  "scripts": {
+    "solid-check": "python3 .agents/skills/solid-principles/solid_validator.py check",
+    "solid-scan": "python3 .agents/skills/solid-principles/solid_validator.py scan",
+    "solid-report": "python3 .agents/skills/solid-principles/solid_validator.py report",
+    "solid-ci": "python3 .agents/skills/solid-principles/solid_validator.py ci"
+  },
+  "packageManager": "npm@10.9.4"
+}
