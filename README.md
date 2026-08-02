@@ -7,25 +7,9 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](/pulls)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)](/.agents/skills/solid-principles/solid_validator.py)
 
-<br>
-
-**Choose your language / 选择语言**
-
-[![English](https://img.shields.io/badge/English-📖-white?style=for-the-badge&labelColor=4285F4)](#english)
-[![中文](https://img.shields.io/badge/中文-📖-white?style=for-the-badge&labelColor=EA4335)](#chinese)
-
 </div>
 
 ---
-
-<a name="english"></a>
-
-<div align="center">
-
-[![English](https://img.shields.io/badge/📖_English-4285F4?style=for-the-badge)](#english)
-[![Switch to 中文 →](https://img.shields.io/badge/Switch_to_中文-EA4335?style=for-the-badge)](#chinese)
-
-</div>
 
 # SOLID Principles — Agent Skills for Principled Architecture
 
@@ -291,15 +275,6 @@ MIT — free to use, modify, and distribute. See [LICENSE](LICENSE) for details.
 ---
 
 <br>
-
-<a name="chinese"></a>
-
-<div align="center">
-
-[![Switch to English →](https://img.shields.io/badge/Switch_to_English-4285F4?style=for-the-badge)](#english)
-[![中文](https://img.shields.io/badge/📖_中文-EA4335?style=for-the-badge)](#chinese)
-
-</div>
 
 # SOLID 原则 — 面向规范架构的 Agent 技能
 
@@ -567,14 +542,6 @@ MIT — 可自由使用、修改和分发。详见 [LICENSE](LICENSE)。
 <br>
 
 <div align="center">
-
-**Switch language / 切换语言**
-
-[![English](https://img.shields.io/badge/📖_English-4285F4?style=flat-square)](#english)
-[![中文](https://img.shields.io/badge/📖_中文-EA4335?style=flat-square)](#chinese)
-
-<br>
-<br>
 
 <sub>MIT © [mayelili](https://github.com/mayelili)</sub>
 
