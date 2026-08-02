@@ -3,6 +3,19 @@
   "version": "1.0.0",
   "private": true,
   "description": "SOLID principles agent skills — code development and review framework for predictable, maintainable architecture",
+  "keywords": [
+    "solid-principles",
+    "agent-skills",
+    "code-review",
+    "static-analysis",
+    "single-responsibility",
+    "open-closed",
+    "liskov-substitution",
+    "interface-segregation",
+    "dependency-inversion",
+    "claude-code",
+    "codex"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/mayelili/solid-principles-skills"
